@@ -1,0 +1,368 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:
+    linear-gradient(135deg,#0f172a,#1e293b,#111827);
+    padding:40px;
+}
+
+/* CONTENEDOR PRINCIPAL */
+
+.contenedor{
+    width:100%;
+    max-width:950px;
+    background:rgba(255,255,255,0.06);
+    backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,0.1);
+    border-radius:25px;
+    padding:40px;
+    box-shadow:0 10px 40px rgba(0,0,0,0.5);
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+/* TITULO */
+
+h1{
+    color:white;
+    font-size:36px;
+    margin-bottom:30px;
+    letter-spacing:1px;
+    text-align:center;
+}
+
+/* PANTALLA */
+
+.pantalla{
+    width:100%;
+    max-width:700px;
+    padding:18px;
+    margin-bottom:40px;
+
+    text-align:center;
+
+    background:linear-gradient(to right,#38bdf8,#0ea5e9);
+
+    color:white;
+    font-size:24px;
+    font-weight:bold;
+
+    border-radius:18px;
+
+    box-shadow:0 5px 25px rgba(14,165,233,0.4);
+
+    letter-spacing:3px;
+}
+
+/* TABLA TEATRO */
+
+.teatro{
+    margin:auto;
+    border-spacing:14px;
+    margin-bottom:40px;
+}
+
+/* ENCABEZADOS */
+
+.teatro th{
+    color:#cbd5e1;
+    font-size:16px;
+    font-weight:600;
+    text-align:center;
+    padding:10px;
+}
+
+/* ASIENTOS */
+
+.teatro td{
+    width:85px;
+    height:85px;
+
+    border-radius:20px;
+
+    text-align:center;
+    vertical-align:middle;
+
+    font-size:28px;
+    font-weight:bold;
+
+    transition:0.3s;
+
+    cursor:pointer;
+
+    border:2px solid transparent;
+}
+
+/* EFECTO HOVER */
+
+.teatro td:hover{
+    transform:scale(1.08);
+}
+
+/* LIBRE */
+
+.libre{
+    background:linear-gradient(145deg,#22c55e,#16a34a);
+    color:white;
+    box-shadow:0 5px 18px rgba(34,197,94,0.5);
+}
+
+/* RESERVADO */
+
+.reservado{
+    background:linear-gradient(145deg,#facc15,#eab308);
+    color:#111827;
+    box-shadow:0 5px 18px rgba(250,204,21,0.5);
+}
+
+/* VENDIDO */
+
+.vendido{
+    background:linear-gradient(145deg,#ef4444,#dc2626);
+    color:white;
+    box-shadow:0 5px 18px rgba(239,68,68,0.5);
+}
+
+/* FORMULARIO */
+
+form{
+    width:100%;
+    max-width:800px;
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+/* GRUPOS */
+
+.grupo{
+    display:flex;
+    flex-direction:column;
+}
+
+/* LABELS */
+
+label{
+    color:white;
+    margin-bottom:8px;
+    font-weight:600;
+    font-size:15px;
+}
+
+/* INPUTS */
+
+input,
+select{
+    height:55px;
+
+    border:none;
+    outline:none;
+
+    border-radius:15px;
+
+    padding:15px;
+
+    background:rgba(255,255,255,0.08);
+
+    color:white;
+
+    font-size:16px;
+
+    border:1px solid rgba(255,255,255,0.1);
+
+    transition:0.3s;
+}
+
+/* FOCUS */
+
+input:focus,
+select:focus{
+    border:1px solid #38bdf8;
+    box-shadow:0 0 15px rgba(56,189,248,0.5);
+}
+
+/* OPCIONES DEL SELECT */
+
+select option{
+    background:#1e293b;
+    color:white;
+}
+
+/* BOTON */
+
+button{
+    grid-column:span 3;
+
+    height:60px;
+
+    border:none;
+
+    border-radius:18px;
+
+    background:linear-gradient(to right,#38bdf8,#0ea5e9);
+
+    color:white;
+
+    font-size:19px;
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+    margin-top:10px;
+
+    box-shadow:0 5px 25px rgba(14,165,233,0.5);
+}
+
+/* HOVER BOTON */
+
+button:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 30px rgba(14,165,233,0.6);
+}
+
+/* MENSAJES */
+
+.mensaje{
+    width:100%;
+    max-width:800px;
+
+    margin-top:25px;
+
+    padding:18px;
+
+    border-radius:15px;
+
+    text-align:center;
+
+    color:white;
+
+    font-size:17px;
+    font-weight:bold;
+
+    background:rgba(255,255,255,0.08);
+
+    border:1px solid rgba(255,255,255,0.1);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+    .contenedor{
+        padding:25px;
+    }
+
+    form{
+        grid-template-columns:1fr;
+    }
+
+    button{
+        grid-column:span 1;
+    }
+
+    .teatro td{
+        width:65px;
+        height:65px;
+        font-size:22px;
+    }
+
+    .teatro th{
+        font-size:13px;
+    }
+
+    h1{
+        font-size:28px;
+    }
+
+    .pantalla{
+        font-size:18px;
+    }
+    /* MENSAJES BONITOS */
+
+.mensaje{
+    width:100%;
+    max-width:800px;
+
+    margin-top:25px;
+
+    padding:18px 22px;
+
+    border-radius:16px;
+
+    font-size:17px;
+    font-weight:600;
+
+    text-align:center;
+
+    animation:aparecer 0.4s ease;
+
+    border:1px solid transparent;
+}
+
+/* EXITO */
+
+.success{
+    background:rgba(34,197,94,0.15);
+    color:#4ade80;
+    border-color:#22c55e;
+    box-shadow:0 0 20px rgba(34,197,94,0.2);
+}
+
+/* ERROR */
+
+.error{
+    background:rgba(239,68,68,0.15);
+    color:#f87171;
+    border-color:#ef4444;
+    box-shadow:0 0 20px rgba(239,68,68,0.2);
+}
+
+/* INFO */
+
+.info{
+    background:rgba(59,130,246,0.15);
+    color:#60a5fa;
+    border-color:#3b82f6;
+    box-shadow:0 0 20px rgba(59,130,246,0.2);
+}
+
+/* ANIMACION */
+
+@keyframes aparecer{
+
+    from{
+        opacity:0;
+        transform:translateY(10px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+/* ASIENTO SELECCIONADO */
+
+.seleccionado{
+
+    transform:scale(1.12);
+
+    border:3px solid white;
+
+    box-shadow:0 0 25px rgba(255,255,255,0.8);
+
+}
+}
